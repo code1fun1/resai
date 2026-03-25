@@ -26,25 +26,41 @@ const AboutPage = () => {
               />
             </div>
           </div>
-          
+
           <div className="container mx-auto px-4 py-12 max-w-4xl">
-            <h1 className="text-3xl font-bold mb-8 text-center">About ResAI</h1>
+            <h1 className="text-3xl font-bold mb-8 text-center">About Us</h1>
 
             <div className="bg-white rounded-lg shadow p-6 md:p-8 mb-10">
+              <p className="mb-6 text-muted-foreground leading-relaxed">
+                ResAI is a one-stop, AI-powered career platform designed to help you grow with clarity, confidence, and purpose. From building a powerful job specific resume to interview prep to upskilling plan, ResAI brings everything you need into one seamless experience.
+              </p>
+              <p className="mb-6 text-muted-foreground leading-relaxed">
+                We believe career growth shouldn't be confusing or overwhelming. It should be clear, guided, and accessible to everyone.
+              </p>
+              <p className="mb-6 text-muted-foreground leading-relaxed">
+                Founded in 2023, ResAI was built to simplify the way people approach their careers. Behind ResAI is a team of experienced professionals, career experts, and AI specialists who understand what it takes to succeed in today's evolving job market. Together, we combine human expertise with intelligent technology to deliver guidance you can trust.
+              </p>
+              <p className="mb-10 text-muted-foreground leading-relaxed">
+                ResAI is built by JupiterBrains, an AI-first technology company focused on building intelligent systems that enhance decision-making, automate workflows, and unlock human potential. This foundation allows us to deliver faster, smarter, and more personalized career support at scale.
+              </p>
+
               <h2 className="text-2xl font-semibold mb-6 flex items-center gap-2">
-                <svg className="lucide lucide-info h-5 w-5 text-primary" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                <svg className="lucide lucide-target h-5 w-5 text-primary" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
                   <circle cx="12" cy="12" r="10" />
-                  <path d="M12 16v-4" />
-                  <path d="M12 8h.01" />
+                  <circle cx="12" cy="12" r="6" />
+                  <circle cx="12" cy="12" r="2" />
                 </svg>
-                Our Story
+                What We Do
               </h2>
-              <p className="mb-6 text-muted-foreground">
-                Founded in 2023, ResAI website was established with a mission to democratize business development tools and make professional business planning accessible to entrepreneurs of all backgrounds.
+              <p className="mb-4 text-muted-foreground leading-relaxed">
+                We help individuals take control of their careers with tools designed for real growth:
               </p>
-              <p className="mb-10 text-muted-foreground">
-                Our team of business experts and AI specialists has created an innovative platform that combines cutting-edge artificial intelligence with proven business methodologies to guide entrepreneurs through every step of their business journey.
-              </p>
+              <ul className="list-disc pl-6 mb-10 space-y-2 text-muted-foreground">
+                <li>AI-powered resume creation and optimization</li>
+                <li>Personalized career path guidance</li>
+                <li>Skill recommendations aligned with your goals</li>
+                <li>Data-driven insights for better career decisions</li>
+              </ul>
 
               <h2 className="text-2xl font-semibold mb-6 flex items-center gap-2">
                 <svg className="lucide lucide-users h-5 w-5 text-primary" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -55,27 +71,9 @@ const AboutPage = () => {
                 </svg>
                 Our Mission
               </h2>
-              <p className="mb-10 text-muted-foreground">
-                At ResAI, our mission is to empower entrepreneurs through guided business development, one step at a time. We believe in removing barriers to entrepreneurship by providing affordable, accessible, and actionable tools that transform ideas into sustainable businesses.
+              <p className="mb-10 text-muted-foreground leading-relaxed">
+                To make career growth simple, intelligent, and accessible for everyone.
               </p>
-
-              <h2 className="text-2xl font-semibold mb-6 flex items-center gap-2">
-                <svg className="lucide lucide-info h-5 w-5 text-primary" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-                  <circle cx="12" cy="12" r="10" />
-                  <path d="M12 16v-4" />
-                  <path d="M12 8h.01" />
-                </svg>
-                Our Approach
-              </h2>
-              <p className="mb-6 text-muted-foreground">
-                We combine AI-powered analysis with personalized guidance to help entrepreneurs:
-              </p>
-              <ul className="list-disc pl-6 mb-10 space-y-2 text-muted-foreground">
-                <li>Create comprehensive business plans and strategies</li>
-                <li>Design professional websites that convert visitors to customers</li>
-                <li>Develop marketing strategies optimized for your specific audience</li>
-                <li>Make data-driven decisions that improve business outcomes</li>
-              </ul>
             </div>
 
             <div className="bg-white rounded-lg shadow p-6 md:p-8">

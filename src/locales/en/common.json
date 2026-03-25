@@ -20,7 +20,6 @@
     "inputRequired": "Email Or Phone No required",
     "minimum10": "Minimum 10 digits are required"
   },
-
   "header": {
     "Home": "Home",
     "Features": "Features",
@@ -95,7 +94,7 @@
     "Location": "Delhi",
     "ViewAllReviewButton": "View All Reviews"
   },
-  "testiMonials":[
+  "testiMonials": [
     {
       "name": "Amitabh Verma",
       "designation": "Marketing Professional",
@@ -186,9 +185,7 @@
       "city": "Thiruvananthapuram",
       "testimonial": "I was amazed by the resume similarity score feature. It really helped me ensure my resume matched the job description I was applying for. The free skill-building courses also helped me stay updated and relevant in the market."
     }
-  ]
-  ,
-
+  ],
   "frameComponentsNine": {
     "EasySteps": "4 EASY STEPS",
     "HowItWork": "How It Works?",
@@ -299,7 +296,6 @@
       "answer": "We are constantly working to improve ResAI by adding new features, updating existing ones, and enhancing the user experience. Regular updates ensure that our platform remains at the cutting edge of resume-building technology and continues to meet the evolving needs of job seekers."
     }
   ],
-
   "chooseTemplate": {
     "ChooseYourTemplates": "Choose your template",
     "CraftResume": "Craft Resume in Minutes",
@@ -377,7 +373,6 @@
     "CareerResources": "Career Resources",
     "CopyRightText": "Copyright",
     "refundpolicy": "Refund policy"
-    
   },
   "videoModal": {
     "VideoTitle": "Tutorial Video",
