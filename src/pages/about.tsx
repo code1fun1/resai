@@ -28,7 +28,7 @@ const AboutPage = () => {
           </div>
 
           <div className="container mx-auto px-4 py-12 max-w-4xl">
-            <h1 className="text-3xl font-bold mb-8 text-center">About Us</h1>
+            <h1 className="text-4xl md:text-5xl font-bold mb-8 text-center">About Us</h1>
 
             <div className="bg-white rounded-lg shadow p-6 md:p-8 mb-10">
               <p className="mb-6 text-muted-foreground leading-relaxed">
@@ -77,38 +77,27 @@ const AboutPage = () => {
             </div>
 
             <div className="bg-white rounded-lg shadow p-6 md:p-8">
-              <h2 className="text-2xl font-semibold mb-6">Contact Information</h2>
-              <div className="space-y-4">
-                <div className="flex items-center gap-3">
-                  <svg className="lucide lucide-map-pin h-5 w-5 text-primary flex-shrink-0" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-                    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
-                    <circle cx="12" cy="10" r="3" />
-                  </svg>
-                  <div>
-                    <p className="font-medium">Address</p>
-                    <p className="text-muted-foreground">A-1105 Aparna maples Bangalore India</p>
+              <h2 className="text-2xl font-semibold mb-6">Reach us out at</h2>
+              <div className="space-y-6">
+                <div className="flex flex-col">
+                  <div className="flex items-baseline gap-2">
+                    <svg className="lucide lucide-mail h-5 w-5 text-primary flex-shrink-0 self-center" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                      <rect width="20" height="16" x="2" y="4" rx="2" />
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                    <p className="font-semibold text-base leading-none">Email</p>
                   </div>
+                  <a href="mailto:resaiadmin@resai.co" className="text-primary hover:underline ml-7 leading-none -mt-2">resaiadmin@resai.co</a>
                 </div>
 
-                <div className="flex items-center gap-3">
-                  <svg className="lucide lucide-mail h-5 w-5 text-primary flex-shrink-0" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-                    <rect width="20" height="16" x="2" y="4" rx="2" />
-                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-                  </svg>
-                  <div>
-                    <p className="font-medium">Email</p>
-                    <a href="mailto:resaiadmin@resai.co" className="text-primary hover:underline">resaiadmin@resai.co</a>
+                <div className="flex flex-col">
+                  <div className="flex items-baseline gap-2">
+                    <svg className="lucide lucide-phone h-5 w-5 text-primary flex-shrink-0 self-center" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                    <p className="font-semibold text-base leading-none">Phone</p>
                   </div>
-                </div>
-
-                <div className="flex items-center gap-3">
-                  <svg className="lucide lucide-phone h-5 w-5 text-primary flex-shrink-0" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                  </svg>
-                  <div>
-                    <p className="font-medium">Phone</p>
-                    <p className="text-muted-foreground">+91-9985308286</p>
-                  </div>
+                  <p className="text-muted-foreground ml-7 leading-none -mt-2">+91-9985308286</p>
                 </div>
               </div>
 
