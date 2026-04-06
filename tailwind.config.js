@@ -52,8 +52,43 @@ module.exports = {
         "primary-16x-p60": "#3f6aff",
         "primary-16x-p150": "#000322",
         goldenrod: "#f7b348",
+        // Design tokens for new home page components
+        color: "#DABF67",
+        "color-2": "#4e3000",
+        "color-dark": {
+          "500": "#04040e",
+        },
+        "color-netural": {
+          white: "#ffffff",
+        },
+        "color-warning": {
+          "50": "#fff9e8",
+        },
+        "color-gray": {
+          "100": "#ebebeb",
+          "200": "rgba(255,255,255,0.6)",
+          "700": "#9ca3af",
+        },
+        p: {
+          "1": "#6b7280",
+        },
+        // Dark card background used across banner, footer, features
+        "primary-02-black-01": "#1c1c1e",
+        // Secondary grey for footer text
+        "secondary-grey-03": "#9ca3af",
       },
-      spacing: {},
+      spacing: {
+        "other-gap-3": "6px",
+        "other-gap-5": "8px",
+        "other-gap-7": "12px",
+        "other-gap-9": "18px",
+        "other-gap-11": "20px",
+        "other-gap-13": "24px",
+        "other-gap-16": "48px",
+        "other-gap-18": "64px",
+        "other-gap-18-2": "64px",
+        "other-gap-18-3": "80px",
+      },
       fontFamily: {
         "buttons-button-lg": "Afacad",
         caption: "'DM Sans'",
@@ -68,6 +103,13 @@ module.exports = {
         "2xs": "11px",
         "2xs-9": "10.9px",
         "xs-5": "11.5px",
+        // Design token border radii
+        "other-radius-full-corner": "999px",
+        "other-radius-xl": "16px",
+        "other-radius-xl2": "24px",
+        "other-radius-lg": "12px",
+        "other-radius-5": "5px",
+        "other-radius-4": "4px",
       },
     },
     fontSize: {
@@ -75,32 +117,44 @@ module.exports = {
       xl: "20px",
       lg: "18px",
       sm: "14px",
+      xs: "12px",
+      "2xl": "24px",
+      "3xl": "22px",
+      "4xl": "36px",
+      "5xl": "48px",
+      "6xl": "60px",
+      "7xl": "26px",
+      "9xl": "28px",
       "13xl": "32px",
       lgi: "19px",
-      "7xl": "26px",
-      "21xl": "40px",
-      "5xl": "24px",
-      "9xs-7": "3.7px",
-      "3xl": "22px",
       smi: "13px",
       "xs-5": "11.5px",
-      "9xl": "28px",
-      xs: "12px",
-      "53xl": "72px",
-      "50xl": "50px",
+      "9xs-7": "3.7px",
+      "21xl": "40px",
       "24xl": "43px",
       "39xl": "58px",
+      "50xl": "50px",
+      "53xl": "72px",
       inherit: "inherit",
     },
     screens: {
       lg: {
         max: "1200px",
       },
+      mq1300: {
+        raw: "screen and (max-width: 1300px)",
+      },
+      mq1100: {
+        raw: "screen and (max-width: 1100px)",
+      },
       mq1050: {
         raw: "screen and (max-width: 1050px)",
       },
       mq850: {
         raw: "screen and (max-width: 850px)",
+      },
+      mq800: {
+        raw: "screen and (max-width: 800px)",
       },
       mq750: {
         raw: "screen and (max-width: 750px)",
@@ -113,8 +167,7 @@ module.exports = {
       },
       mq360: {
         raw: "screen and (max-width: 360px)",
-      }
-     
+      },
     },
   },
   corePlugins: {
