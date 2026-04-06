@@ -1,6 +1,6 @@
-# React + Vite + Tailwind CSS Project
+# ResAI - Career Engineering Platform
 
-A modern React-based project utilizing the latest frontend technologies and tools for building responsive web applications.
+A modern React-based career engineering platform that helps professionals optimize their job search, resume building, and career development using AI-powered tools and personalized guidance.
 
 ## 🚀 Features
 
@@ -8,6 +8,9 @@ A modern React-based project utilizing the latest frontend technologies and tool
 - **Vite** - Lightning-fast build tool and development server
 - **TailwindCSS** - Utility-first CSS framework with extensive customization
 - **React Router** - Declarative routing for React applications
+- **Modern UI Components** - Customizable design system with Button, Header, and more
+- **Responsive Design** - Mobile-first approach with breakpoint optimization
+- **Career Tools** - Resume analysis, skill gap assessment, and career roadmapping
 
 ## 📋 Prerequisites
 
@@ -19,7 +22,7 @@ A modern React-based project utilizing the latest frontend technologies and tool
 1. Install dependencies:
 
 ```bash
-npm install
+npm install --legacy-peer-deps
 # or
 yarn install
 ```
@@ -27,7 +30,7 @@ yarn install
 2. Start the server:
 
 ```bash
-npm run start
+npm start
 # or
 yarn start
 ```
@@ -36,9 +39,11 @@ yarn start
 
 ```
 /
-├── public/              # Static assets
+├── public/              # Static assets and images
 ├── src/
 │   ├── components/      # Reusable UI components
+│   │   ├── ui/         # Design system components (Button, etc.)
+│   │   └── ...         # Feature components
 │   ├── pages/           # Page components
 │   ├── styles/          # Global styles and Tailwind configuration
 │   ├── App.jsx          # Main application component
