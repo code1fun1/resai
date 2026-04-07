@@ -22,7 +22,7 @@ const DefaultStatusIncludeCurrent: FunctionComponent<
           Start free. Upgrade when you're ready.
         </h2>
       </section>
-      <div className="w-[1240px] relative tracking-[-0.02em] leading-[155%] whitespace-pre-wrap hidden">
+      <div className="w-full max-w-[1240px] relative tracking-[-0.02em] leading-[155%] whitespace-pre-wrap hidden">
         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit lorem
         sagittis, <br />
         proin ut lectus sed ut.

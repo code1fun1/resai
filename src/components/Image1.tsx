@@ -8,14 +8,14 @@ export type Image1Type = {
 const Image1: FunctionComponent<Image1Type> = ({ className = "" }) => {
   return (
     <div
-      className={`h-[900px] w-[695px] overflow-hidden shrink-0 flex items-start pt-0 px-[29px] pb-44 box-border max-w-full text-left text-base text-color-dark-500 font-[Roboto] mq800:min-w-full mq450:h-auto mq1300:flex-1 ${className}`}
+      className={`h-[900px] w-[695px] overflow-hidden shrink-0 flex items-start pt-0 px-[29px] pb-44 box-border max-w-full text-left text-base text-color-dark-500 font-[Roboto] mq800:min-w-full mq800:h-auto mq800:w-full mq450:h-auto mq450:w-full mq450:pb-8 mq450:px-4 mq1300:flex-1 ${className}`}
     >
       <img
         className="h-[803.7px] w-[552.5px] relative object-cover hidden z-[1] shrink-0"
         alt=""
         src="/young-smiling-woman-pointing-finger-upper-left-corner-empty-space-shopping-sale-advertisement-standing-white-background-1@2x.png"
       />
-      <div className="mb-[-217.3px] w-[602.9px] flex items-start justify-between pt-[319px] pb-[174.3px] pl-[11px] pr-8 box-border gap-5 bg-cover bg-no-repeat shrink-0 max-w-full mq450:flex-wrap mq450:gap-5" style={{ backgroundImage: "url('/image-1718@2x.png')", backgroundPosition: '50% -80px' }}>
+      <div className="mb-[-217.3px] w-[602.9px] max-w-full flex items-start justify-between pt-[319px] pb-[174.3px] pl-[11px] pr-8 box-border gap-5 bg-cover bg-no-repeat shrink-0 mq800:w-full mq800:mb-0 mq800:pt-[150px] mq800:pb-[80px] mq450:flex-wrap mq450:gap-5 mq450:w-full mq450:pt-[100px] mq450:pb-[50px]" style={{ backgroundImage: "url('/image-1718@2x.png')", backgroundPosition: '50% -80px' }}>
         <img
           className="w-[602.9px] relative max-h-full object-cover hidden shrink-0"
           alt=""
@@ -52,7 +52,7 @@ const Image1: FunctionComponent<Image1Type> = ({ className = "" }) => {
           />
         </div>
       </div>
-      <div className="h-20 w-[236px] [backdrop-filter:blur(15px)] rounded-other-radius-xl bg-[rgba(255,255,255,0.9)] border-color-netural-white border-solid border-[1px] box-border flex flex-col items-start justify-center py-3.5 px-other-gap-9 shrink-0 z-[2] ml-[-222.6px] relative self-end">
+      <div className="h-20 w-[236px] max-w-[90%] [backdrop-filter:blur(15px)] rounded-other-radius-xl bg-[rgba(255,255,255,0.9)] border-color-netural-white border-solid border-[1px] box-border flex flex-col items-start justify-center py-3.5 px-other-gap-9 shrink-0 z-[2] ml-[-222.6px] relative self-end mq800:ml-0 mq800:mt-4 mq450:ml-0 mq450:mt-4 mq450:w-full">
         <div className="w-[175px] flex flex-col items-start">
           <div className="self-stretch flex items-end">
             <div className="flex-1 flex items-center gap-other-gap-7">

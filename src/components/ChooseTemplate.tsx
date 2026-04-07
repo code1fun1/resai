@@ -64,8 +64,8 @@ const ChooseTemplate: FunctionComponent<FrameComponent11Type> = ({
       />
       <div className="w-px h-[935px] absolute !m-[0] right-[440px] bottom-[-190px] box-border z-[1] border-r-[1px] border-dashed border-gray-1100" />
       <div className="w-px h-[935px] absolute !m-[0] bottom-[-190px] left-[417px] box-border z-[1] border-r-[1px] border-dashed border-gray-1100" />
-      <div className="w-[1140px] flex flex-row mq750:items-center mq750:justify-center items-end justify-between max-w-full gap-[20px] z-[2] mq750:flex-wrap">
-        <div className="flex flex-col mq750:items-center mq750:justify-center items-start justify-start gap-[17px] min-w-[390px] max-w-full mq750:flex-1 mq750:min-w-full">
+      <div className="w-full max-w-[1140px] flex flex-row mq750:items-center mq750:justify-center items-end justify-between gap-[20px] z-[2] mq750:flex-wrap mq450:flex-col">
+        <div className="flex flex-col mq750:items-center mq750:justify-center items-start justify-start gap-[17px] max-w-full mq750:flex-1 mq750:min-w-full mq450:w-full">
           <b className="relative tracking-[0.04em] leading-[20px] uppercase">
           {i18n("chooseTemplate.ChooseYourTemplates")}
           </b>

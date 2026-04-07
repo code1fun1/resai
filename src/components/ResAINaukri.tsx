@@ -17,7 +17,7 @@ const ResAINaukri: FunctionComponent<ResAINaukriType> = ({
             Why ResAI vs Naukri Resume Services?
           </h2>
         </div>
-        <div className="w-[1240px] relative text-lg tracking-[-0.02em] leading-[155%] text-color-gray-700 whitespace-pre-wrap text-left hidden shrink-0">
+        <div className="w-full max-w-[1240px] relative text-lg tracking-[-0.02em] leading-[155%] text-color-gray-700 whitespace-pre-wrap text-left hidden shrink-0">
           Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit lorem
           sagittis, <br />
           proin ut lectus sed ut.
@@ -25,7 +25,7 @@ const ResAINaukri: FunctionComponent<ResAINaukriType> = ({
       </div>
       <div className="flex flex-col items-center gap-4 text-2xl text-color-2">
         <section className="w-full max-w-[1240px] flex items-start justify-center flex-wrap content-start gap-4 text-left text-2xl text-p-1 font-[Roboto]">
-          <div className="h-[358px] w-[400px] rounded-[30px] bg-[#f6f6f6] overflow-hidden shrink-0 flex items-start pt-[40.2px] px-8 pb-[41.8px] box-border mq450:pt-[26px] mq450:pb-[27px] mq450:box-border">
+          <div className="h-[358px] w-[400px] max-w-full rounded-[30px] bg-[#f6f6f6] overflow-hidden shrink-0 flex items-start pt-[40.2px] px-8 pb-[41.8px] box-border mq450:pt-[26px] mq450:pb-[27px] mq450:box-border mq450:w-full">
             <div className="h-[276px] w-[336px] flex flex-col items-start justify-between gap-2">
               <img
                 className="w-[145.3px] relative max-h-full"
@@ -42,7 +42,7 @@ const ResAINaukri: FunctionComponent<ResAINaukriType> = ({
               </div>
             </div>
           </div>
-          <div className="h-[358px] w-[400px] rounded-[30px] bg-primary-02-black-01 overflow-hidden shrink-0 flex items-start pt-[40.2px] px-8 pb-[41.8px] box-border text-color-netural-white mq450:pt-[26px] mq450:pb-[27px] mq450:box-border">
+          <div className="h-[358px] w-[400px] max-w-full rounded-[30px] bg-primary-02-black-01 overflow-hidden shrink-0 flex items-start pt-[40.2px] px-8 pb-[41.8px] box-border text-color-netural-white mq450:pt-[26px] mq450:pb-[27px] mq450:box-border mq450:w-full">
             <div className="h-[276px] w-[336px] flex flex-col items-start justify-between gap-2">
               <img
                 className="w-[197px] h-10 object-cover"

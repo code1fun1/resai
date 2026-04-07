@@ -38,7 +38,7 @@ const Faq: FunctionComponent<FrameComponent10Type> = ({ className = ""}) => {
       <div className="absolute top-[0px] left-[417px] box-border w-px h-[935px] z-[1] border-r-[1px] border-dashed border-gray-1100" />
       <div className="absolute top-[0px] left-[0px] bg-neutrals-n0 w-full flex flex-row items-start justify-center py-20  mq5502:pb-[5rem]  mq5502:pt-[5px] px-5 box-border min-h-[0] max-w-full">
         <div className="h-[1800px] w-[1440px] relative bg-neutrals-n0 hidden max-w-full" />
-        <div className="w-[752px] overflow-auto shrink-0 flex flex-col mq750:items-center mq750:justify-center items-center justify-start gap-[56px] max-w-full z-[2] mq750:gap-[28px]">
+        <div className="w-full max-w-[752px] overflow-auto shrink-0 flex flex-col mq750:items-center mq750:justify-center items-center justify-start gap-[56px] z-[2] mq750:gap-[28px] mq450:gap-[14px]">
           <div className="flex flex-col mq750:items-center mq750:justify-center items-center justify-start gap-[17px] max-w-full">
             <b className="relative tracking-[0.04em] leading-[20px] uppercase inline-block min-w-[36px]">
               {i18n("faqs.FaqTitle")}

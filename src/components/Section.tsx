@@ -11,7 +11,7 @@ const Section: FunctionComponent<SectionType> = ({ className = "" }) => {
     <section
       className={`self-stretch bg-[#f6f6f6] flex items-center justify-center py-20 px-[100px] box-border max-w-full mq800:pl-[50px] mq800:pr-[50px] mq800:box-border mq450:py-[34px] mq450:px-5 mq450:box-border mq1100:pt-[52px] mq1100:pb-[52px] mq1100:box-border ${className}`}
     >
-      <div className="w-full max-w-[1240px] rounded-[50px] bg-primary-02-black-01 overflow-hidden flex flex-col items-start p-[90px] box-border relative isolate mq800:py-[58px] mq800:px-[22px] mq800:box-border mq1300:pl-[45px] mq1300:pr-[45px] mq1300:box-border">
+      <div className="w-full max-w-[1240px] rounded-[50px] bg-primary-02-black-01 overflow-hidden flex flex-col items-start p-[90px] box-border relative isolate mq800:py-[58px] mq800:px-[22px] mq800:box-border mq450:py-[40px] mq450:px-5 mq450:box-border mq1300:pl-[45px] mq1300:pr-[45px] mq1300:box-border">
         <img
           className="w-[3640.6px] h-[1159px] absolute !!m-[0 important] right-[-1458.4px] bottom-[-352px] shrink-0"
           alt=""

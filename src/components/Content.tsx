@@ -8,10 +8,10 @@ export type ContentType = {
 const Content: FunctionComponent<ContentType> = ({ className = "" }) => {
   return (
     <div
-      className={`self-stretch flex-1 flex flex-col items-start justify-center py-other-gap-18 pl-[100px] pr-[70px] box-border gap-other-gap-16 min-w-[484px] max-w-full z-[0] text-left text-7xl text-color-dark-500 font-[Roboto] mq800:gap-6 mq800:py-[42px] mq800:pl-[50px] mq800:pr-[35px] mq800:box-border mq800:min-w-full mq450:pl-5 mq450:box-border ${className}`}
+      className={`self-stretch flex-1 flex flex-col items-start justify-center py-other-gap-18 pl-[100px] pr-[70px] box-border gap-other-gap-16 max-w-full z-[0] text-left text-7xl text-color-dark-500 font-[Roboto] mq800:gap-6 mq800:py-[42px] mq800:pl-[50px] mq800:pr-[35px] mq800:box-border mq450:pl-5 mq450:pr-5 mq450:box-border ${className}`}
     >
       <div className="self-stretch flex flex-col items-start gap-other-gap-5">
-        <h1 className="m-0 w-[618.1px] relative text-[72px] leading-[125%] font-black font-[Roboto] inline-block shrink-0 mq800:text-[58px] mq800:leading-[72px] mq450:text-[43px] mq450:leading-[54px]">
+        <h1 className="m-0 max-w-[618.1px] w-full relative text-[72px] leading-[125%] font-black font-[Roboto] inline-block shrink-0 mq800:text-[58px] mq800:leading-[72px] mq450:text-[43px] mq450:leading-[54px]">
           <span>{`Your next career. `}</span>
           <span className="text-[#4e3000]">Engineered.</span>
         </h1>
@@ -71,7 +71,7 @@ const Content: FunctionComponent<ContentType> = ({ className = "" }) => {
           buttonColor="#04040e"
         />
       </div>
-      <div className="w-[235px] flex flex-col items-start gap-4 text-lg">
+      <div className="max-w-[235px] w-full flex flex-col items-start gap-4 text-lg mq450:max-w-full">
         <div className="flex items-center shrink-0">
           <img
             className="h-12 w-12 relative rounded-other-radius-full-corner object-cover"
@@ -100,8 +100,8 @@ const Content: FunctionComponent<ContentType> = ({ className = "" }) => {
             src="/Profile-Avatars4@2x.png"
           />
         </div>
-        <div className="w-[386px] flex items-center shrink-0">
-          <div className="w-[379px] flex flex-col items-start gap-other-gap-3">
+        <div className="max-w-[386px] w-full flex items-center shrink-0">
+          <div className="max-w-[379px] w-full flex flex-col items-start gap-other-gap-3">
             <div className="self-stretch relative tracking-[-0.02em] leading-[155%] font-medium">
               Join 3,200+
             </div>

@@ -16,7 +16,7 @@ const ApproachRow: FunctionComponent<{
     <div className="relative self-stretch w-full">
 
       {/* WHITE BASE CARD — overflow hidden for full wipe effect */}
-      <div className="relative overflow-hidden bg-color-netural-white rounded-other-radius-xl2 flex items-center px-other-gap-13 py-7 pr-[320px] mq800:pr-5">
+      <div className="relative overflow-hidden bg-color-netural-white rounded-other-radius-xl2 flex items-center px-other-gap-13 py-7 pr-[320px] mq800:pr-5 mq450:pr-4 mq450:px-3">
 
         {/* Golden wipe overlay — fills from RIGHT to LEFT when arrow is hovered */}
         <div
@@ -38,7 +38,7 @@ const ApproachRow: FunctionComponent<{
 
       {/* RIGHT SIDE — HOVER TRIGGER */}
       <div
-        className="absolute right-0 top-1/2 -translate-y-1/2 flex items-center cursor-pointer"
+        className="absolute right-0 top-1/2 -translate-y-1/2 flex items-center cursor-pointer mq450:hidden"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
       >

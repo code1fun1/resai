@@ -26,7 +26,7 @@ const HowItWorks: FunctionComponent<HowItWorksType> = ({ className = "" }) => {
           </h1>
         </div>
 
-        <div className="w-[1240px] relative text-lg tracking-[-0.02em] leading-[155%] text-color-gray-700 whitespace-pre-wrap hidden shrink-0">
+        <div className="w-full max-w-[1240px] relative text-lg tracking-[-0.02em] leading-[155%] text-color-gray-700 whitespace-pre-wrap hidden shrink-0">
           Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit lorem
           sagittis, <br />
           proin ut lectus sed ut.
